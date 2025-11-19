@@ -1,0 +1,5 @@
+{
+  "name": "TerraTracker: Real-time Solar System",
+  "description": "An interactive, real-time 3D-style visualization of the solar system focusing on Earth's exact location, enhanced with AI-powered cosmic insights.",
+  "requestFramePermissions": []
+}
